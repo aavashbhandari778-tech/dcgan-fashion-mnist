@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Image Generation with a Deep Convolutional GAN on Fashion-MNIST"
+abstract: "A deep convolutional generative adversarial network (DCGAN) in PyTorch learns to generate Fashion-MNIST clothing images."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/dcgan-fashion-mnist"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - deep-learning
+  - generative-adversarial-network
+  - pytorch
+  - image-generation
